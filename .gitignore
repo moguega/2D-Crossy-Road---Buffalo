@@ -1,0 +1,13 @@
+# Executável
+jogo
+
+# Arquivos de debug/compilação
+*.o
+*.out
+
+# VS Code
+.vscode/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
